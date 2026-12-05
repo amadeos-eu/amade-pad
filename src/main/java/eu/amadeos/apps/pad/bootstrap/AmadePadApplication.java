@@ -14,7 +14,7 @@ public final class AmadePadApplication {
     }
 
     public static void main(String[] args) {
-        AmadeApplication.launch(APP, injector -> {
+        AmadeApplication.launchSingle(APP, args, injector -> {
             MainWindow window = injector.getInstance(MainWindow.class);
             MainPresenter presenter = injector.getInstance(MainPresenter.class);
             window.bind(presenter);
